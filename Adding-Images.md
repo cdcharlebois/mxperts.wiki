@@ -7,7 +7,8 @@ _"A picture is worth a thousand words"_ - literally everybody.
 3. `commit` your changes and `push` them to this repository
 4. in your page, use `[[images/{path/to/your/image/file.name}]]` to reference your image.
 5. double-check that it works with the **preview** button
-6. Smile
+6. Smile 😄 
+
     [[images/avatar.jpeg]]
 
 ### Further Work

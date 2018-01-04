@@ -16,6 +16,7 @@ Testing a SAML configuration is often a challenge since it requires a lot of coo
 7. Choose "InCommon Federation" for the **Assertion Type** and choose "givenName" for the **Lookup Attribute**
 8. Finish the rest of the configuration as you would for your SAML configuration and you're done!
 9. Test your login by enabling this new IdP Configuration and then visit your application in a new incognito window to be redirected to the TestShib.org login page, where it will provide you with credentials to use.
+    [[images/testshib.png]]
 10. Use those credentials to log in! 🔓 
 
 ### Further Work

@@ -7,7 +7,7 @@ Sometimes you know of a great module but it's been created in a newer version of
 
 1. An _mpk_ file is just a zipfile that contains the _mpr_.  So to get access to the modeler part of a module export you can unzip the _mpk_.  The `mpk` contains a normal project directory with an _mpr_.
 
-    [[images\/change-modeler-mpk-version/unzip2.png]]
+    [[images/unzip2.png]]
 
 2. Open the _mpr_ with a sqllite editor. there is a table called **metadata** or something similar, that table has I think 3 fields. Two of them are version numbers: 
     + Field1:  6.9.0    
